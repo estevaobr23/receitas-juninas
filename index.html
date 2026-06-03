@@ -1198,6 +1198,51 @@
       flex-grow: 1;
     }
 
+    /* Bloco de fechamento (CTA) abaixo dos cards */
+    .anatomia-cta {
+      text-align: center;
+      max-width: 680px;
+      margin: 48px auto 0;
+    }
+
+    .anatomia-cta-titulo {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+
+    .anatomia-cta-titulo strong {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .anatomia-cta-sub {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    .anatomia-cta .btn-vip {
+      display: inline-flex;
+      width: auto;
+      max-width: 100%;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (max-width: 600px) {
+      .anatomia-cta-titulo {
+        font-size: 1.25rem;
+      }
+      .anatomia-cta .btn-vip {
+        display: flex;
+        width: 100%;
+      }
+    }
+
     .anatomia-card h3 {
       font-size: 1.2rem;
       font-weight: 800;
@@ -2539,6 +2584,12 @@
             <p>Segredos de vó revelados no final de cada receita para garantir a textura e o sabor inesquecíveis.</p>
           </div>
         </div>
+      </div>
+
+      <div class="anatomia-cta">
+        <h3 class="anatomia-cta-titulo">Tudo isso aplicado em <strong>50 Receitas Juninas</strong> prontas para você arrasar no seu Arraiá.</h3>
+        <p class="anatomia-cta-sub">O método à prova de falhas para cozinhar com confiança e sem desperdício.</p>
+        <a href="#comprar" class="btn-vip">QUERO ACESSAR AS 50 RECEITAS AGORA ➔</a>
       </div>
     </div>
   </section>
